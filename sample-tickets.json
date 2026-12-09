@@ -1,0 +1,50 @@
+[
+    {
+        "title": "Warehouse labels print blank",
+        "details": "All four packing stations print blank shipping labels. Test pages work, but no parcels have shipped since 09:20."
+    },
+    {
+        "title": "Invitation opens the wrong workspace",
+        "details": "An invited contractor lands in their personal workspace after accepting. Three invitations produced the same result."
+    },
+    {
+        "title": "Refund missing from activity history",
+        "details": "A refund appears in the payment processor but not on the customer timeline. Support cannot confirm its status in the app."
+    },
+    {
+        "title": "Screen reader skips the Save button",
+        "details": "On the profile form, keyboard focus reaches Save but VoiceOver announces only “button.” Other controls have labels."
+    },
+    {
+        "title": "Scheduled reports arrive one hour early",
+        "details": "Weekly reports set for 09:00 Europe/London started arriving at 08:00 after the clock change."
+    },
+    {
+        "title": "Inventory counts frozen across stores",
+        "details": "All store dashboards show yesterday’s stock levels while point-of-sale transactions continue. Staff are accepting orders for unavailable items."
+    },
+    {
+        "title": "Mobile attachment upload stalls",
+        "details": "On iOS Safari a 3 MB PDF stays at 99%. The same file uploads from desktop."
+    },
+    {
+        "title": "Cannot remove a former team member",
+        "details": "Two administrators receive a server error when revoking a former employee’s membership. The account still appears active."
+    },
+    {
+        "title": "Search omits names with accents",
+        "details": "Searching for Jose does not return José in the customer directory. An exact accented search succeeds."
+    },
+    {
+        "title": "Draft notes disappear after reconnect",
+        "details": "A field worker wrote notes offline. After reconnecting, the ticket showed the older text without a conflict warning."
+    },
+    {
+        "title": "Request compact density in ticket list",
+        "details": "An agent using a small laptop would like shorter rows to see more tickets without scrolling."
+    },
+    {
+        "title": "Notification emails have broken logo",
+        "details": "The email text and action link work, but the header image is missing in both Gmail and Outlook."
+    }
+]
