@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ticket Triage · Operations</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <i aria-hidden="true"></i>Ticket Triage<span>Local workspace</span>
+    </header>
+    <main>
+      <div class="top">
+        <h1>Operations inbox</h1>
+        <div>
+          <button class="primary" id="triage" disabled>Triage queue</button>
+          <button class="primary" id="new">+ New ticket</button>
+        </div>
+      </div>
+      <section class="stats" aria-label="Queue overview"></section>
+      <output id="ai-health" role="status"></output
+      ><output id="queue-error" role="alert"></output>
+      <section class="panel">
+        <div class="bar">
+          <div class="tabs" aria-label="Status filter"></div>
+          <input
+            type="search"
+            placeholder="Search tickets…"
+            aria-label="Search tickets"
+          />
+        </div>
+        <div class="scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Subject</th>
+                <th>Priority</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div class="empty"></div>
+        <footer><span id="count"></span><span>Priority order ↓</span></footer>
+      </section>
+    </main>
+    <dialog id="create">
+      <form>
+        <h2>New ticket</h2>
+        <label
+          >Subject<input
+            name="title"
+            required
+            maxlength="180"
+            autofocus /></label
+        ><label
+          >Description<textarea
+            name="details"
+            required
+            maxlength="12000"
+            rows="6"
+          ></textarea></label
+        ><output role="alert"></output>
+        <footer>
+          <button type="button" data-close-dialog>
+            Cancel</button
+          ><button class="primary">Create ticket</button>
+        </footer>
+      </form>
+    </dialog>
+    <dialog id="detail">
+      <div id="content"></div>
+      <output role="alert"></output>
+      <p>
+        <button id="status"></button>
+        <button data-close-dialog>Close</button>
+      </p>
+    </dialog>
+    <script type="module" src="/scripts/app.js"></script>
+  </body>
+</html>
